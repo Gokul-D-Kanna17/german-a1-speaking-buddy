@@ -1,90 +1,47 @@
 # German A1 Speaking Buddy
 
-**AI-powered German speaking assistant for beginners**, designed to help international learners build confidence and fluency for the Goethe/TELC A1 exam, and beyond. More than just a study tool, this project is a stepping stone towards an **adaptive AI language companion** that grows with the learner.
+A Python/Tkinter desktop prototype for rehearsing short German A1 speaking tasks. The learner picks an exercise, responds aloud, and sees the recognised text alongside an English translation. Keeping the two outputs visible makes it possible to spot a transcription mismatch before interpreting the translation.
 
----
+**This repository is a showcase, not the desktop app installer.** It contains the public page, demo media and documentation. No private application code is included. The showcase does not open a microphone or send a recording.
 
-## Project Overview
+<table>
+  <tr>
+    <td><img src="assets/teil-2-demo.jpg" width="270" alt="The Teil 2 app window showing a German question, a recognised German response, and its English translation"></td>
+    <td><strong>From the recorded prototype:</strong> “Wo ist der Supermarkt?”<br><br>
+    The learner records a reply. The app displays the German transcript and its English translation. That display shows what the system recognised, not how well the learner pronounced it.<br><br>
+    <a href="docs/demo-walkthrough.md">Read the demo walkthrough</a> · <a href="assets/teil-2-demo.mp4">Watch the 12-second app-window clip</a></td>
+  </tr>
+</table>
 
-Learning to speak a new language is hard, especially for beginners. Speaking requires practice, a partner, and instant feedback, which is often hard to find.  
-**German A1 Speaking Buddy** solves this by simulating the A1 exam’s three speaking parts using:
+## What the recording demonstrates
 
-- Interactive **speech recognition**
-- **Text-to-speech prompts**
-- **Instant translation**  
-This allows learners to practice anytime, anywhere, building confidence and speaking skills effectively.
+| Exercise | Practice task |
+| --- | --- |
+| **Teil 1: Introduce yourself** | Respond to prompts about your name, age, city, languages and interests. |
+| **Teil 2: Answer questions** | Answer a short thematic question, such as giving directions to a supermarket. |
+| **Teil 3: Respond to a request** | Respond to a practical request, such as someone asking for a lamp. |
 
----
+The full recording shows the three options in the desktop menu. It also shows Start/Stop Recording, a typed-answer control, the recognised text, an English translation and a submission confirmation. The typed-answer control is visible; the published excerpt demonstrates the spoken path.
 
-## Key Features
+## How the prototype is organised
 
-- **Complete Exam Simulation**
-  - **Teil 1:** Introduce yourself (Name, age, country)
-  - **Teil 2:** Answer topic-based questions (Family, Hobbies, Weather)
-  - **Teil 3:** Respond to requests (e.g., “Can I have a book?”)
+The documented architecture separates the Tkinter practice interface from prompt playback, speech recognition and translation. The transcript is the boundary between recognition and translation: a recognition error can carry through even when the translation service behaves as expected. The [architecture notes](docs/architecture.md) describe what the recording confirms, what the original project documentation reports and what could not be verified without the private source.
 
-- **Interactive Speech Support**
-  - Listen to questions in German (Text-to-Speech)
-  - Speak your answers and get recognized by AI (Speech Recognition)
-  - Translate responses to English instantly
+**Not demonstrated:** pronunciation, fluency or grammar scoring; adaptive conversation; and progress tracking. These are potential extensions, not working features. The exercises are inspired by A1 speaking tasks and are not an official exam or scoring tool.
 
-- **User-Friendly Interface**
-  - Built with Python Tkinter for smooth and simple interaction
-  - Accessible for beginners with minimal setup
+## Open the showcase locally
 
----
+```bash
+python -m http.server 8000
+```
 
-## Demo Video
+Open `http://localhost:8000` from the directory containing `index.html`. The page uses local assets and does not require the desktop application or a Python package install.
 
-A short video demonstration shows the app in action: how it interacts, recognizes speech, and gives instant feedback.
+| Path | Contents |
+| --- | --- |
+| `index.html` | Public showcase page |
+| `assets/` | Showcase stylesheet, authentic still and app-window-only demo clip |
+| `docs/` | Demo walkthrough and architecture notes |
+| `demo.mp4` | Original screen recording, preserved unchanged |
 
----
-
-## Technology Stack
-
-Python | Tkinter | pyttsx3 (Text-to-Speech) | SpeechRecognition | googletrans (Translation)
-
----
-
-## Future Roadmap
-
-This project is **actively evolving** with ambitious plans:
-
-1. **Automated Speech Evaluation**
-   - AI-powered feedback on pronunciation, fluency, and grammar
-   - Personalized suggestions for improvement
-
-2. **Adaptive AI Conversations**
-   - Dynamic dialogues that adjust to learner level.
-   - Simulates real-life conversations beyond exam preparation
-
-3. **Expanded Content**
-   - More diverse questions, topics, and daily-life scenarios
-   - A resource hub for international learners in Germany
-
-4. **Progress Tracking**
-   - Dashboards to monitor improvement over time
-   - Motivational metrics to encourage continuous learning
-
----
-
-## Impact
-
-This project is **more than just a study app**. It’s designed to:
-
-- Help international students integrate faster into German-speaking environments
-- Reduce the stress of speaking practice for beginners
-- Showcase the potential of AI-assisted education
-- Serve as a strong portfolio piece demonstrating initiative, technical skill, and problem-solving
-
----
-
-## Notes
-
-- Requires a microphone and internet connection for full functionality
-- Desktop app (Windows, MacOS, Linux) with minimal setup
-- Contributions and feedback are welcome to make it better for learners worldwide
-- This repository is a *public demo showcase* of my German A1 Speaking Buddy project.  
-- The core application source code is private to protect ongoing development work and intellectual property.  
-- This repository contains the project overview, a working demo video, and a portfolio HTML page for public viewing.
-
+**Gokul Kanna**

@@ -1,61 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>German A1 Speaking Buddy</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
-<style>
-  body { font-family: 'Poppins', Arial, sans-serif; margin: 30px; max-width: 800px; margin-left:auto; margin-right:auto; line-height:1.6; color:#222; }
-  h1 { color: #0066cc; }
-  h2 { border-bottom:2px solid #0066cc; padding-bottom:5px; }
-  ul { list-style-type: square; margin-left:20px; }
-  video { max-width:100%; height:auto; border:1px solid #ccc; margin:20px 0; border-radius:5px; }
-  footer { font-size:0.9em; color:#555; margin-top:40px; text-align:center; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A recorded walkthrough and design notes for Gokul Kanna’s German A1 Speaking Buddy desktop prototype.">
+  <title>German A1 Speaking Buddy · Gokul Kanna</title>
+  <link rel="stylesheet" href="assets/showcase.css">
 </head>
 <body>
+  <main>
+    <header>
+      <p class="eyebrow">Desktop prototype / Project showcase</p>
+      <h1>German A1 Speaking Buddy</h1>
+      <p class="summary">Practise a short German reply, see what the app heard, and compare it with the English translation.</p>
+    </header>
 
-<h1>German A1 Speaking Buddy</h1>
-<p><em>An AI-powered language assistant designed to help beginners practice German speaking skills and gain confidence in real-world conversations.</em></p>
+    <section class="demo" aria-labelledby="demo-heading">
+      <figure>
+        <video controls playsinline preload="metadata" poster="assets/teil-2-demo.jpg" width="492" height="660" aria-label="Silent app-window recording of the A1 places question">
+          <source src="assets/teil-2-demo.mp4" type="video/mp4">
+          <a href="assets/teil-2-demo.mp4">Open the demo clip</a>.
+        </video>
+        <figcaption>A 12-second silent excerpt of the original desktop prototype.</figcaption>
+      </figure>
+      <div>
+        <h2 id="demo-heading">A short reply, from prompt to translation</h2>
+        <ol>
+          <li>The app asks <span lang="de">“Wo ist der Supermarkt?”</span></li>
+          <li>The learner records a reply in German. The screen shows that recording is active.</li>
+          <li>The app displays the recognised answer and its English translation: “The supermarket is around the corner here”.</li>
+        </ol>
+        <p>The transcript tells you what the app heard. It is not a pronunciation or grammar score.</p>
+        <p class="notice">This page is a recorded showcase. It does not activate your microphone or install the app.</p>
+      </div>
+    </section>
 
-<h2>Project Overview</h2>
-<p>Speaking a new language is the hardest skill to master. German A1 Speaking Buddy simulates the Goethe/TELC A1 exam’s speaking parts, offering interactive speech recognition, text-to-speech prompts, and instant translation to help learners practice anytime, anywhere.</p>
+    <section aria-labelledby="practice-heading">
+      <h2 id="practice-heading">Three kinds of speaking practice</h2>
+      <dl>
+        <dt>Teil 1 · Introduce yourself</dt>
+        <dd>Use short prompts about your background, languages and interests.</dd>
+        <dt>Teil 2 · Answer a topic question</dt>
+        <dd>Respond to an everyday question, such as giving directions.</dd>
+        <dt>Teil 3 · Respond to a request</dt>
+        <dd>Practise a reply to a practical situation, such as someone asking for a lamp.</dd>
+      </dl>
+    </section>
 
-<h2>Key Features</h2>
-<ul>
-  <li>Complete Three-Part Exam Simulation (Introduce yourself, Topic Questions, Requests)</li>
-  <li>Interactive Speech Support with real-time recognition and translation</li>
-  <li>Simple Tkinter-based user interface for beginners</li>
-</ul>
+    <section aria-labelledby="scope-heading">
+      <h2 id="scope-heading">What this prototype does not assess</h2>
+      <p>The prototype demonstrates a prompt, response, transcript and translation. It does not demonstrate pronunciation, fluency or grammar scoring, adaptive conversations or progress tracking. It is not an official exam tool.</p>
+      <p><a href="https://github.com/Gokul-D-Kanna17/german-a1-speaking-buddy">View the GitHub project and technical notes</a>.</p>
+    </section>
 
-<h2>Demo Video</h2>
-<video controls>
-  <source src="demo.mp4" type="video/mp4" />
-  Your browser does not support the video tag.
-</video>
-
-<h2>Technology Stack</h2>
-<p>Python | Tkinter | pyttsx3 | SpeechRecognition | googletrans</p>
-
-<h2>Future Roadmap</h2>
-<ul>
-  <li>AI-powered pronunciation and grammar evaluation</li>
-  <li>Adaptive conversations based on user level </li>
-  <li>Expanded content and scenarios for everyday life</li>
-  <li>Progress tracking dashboards for learners</li>
-</ul>
-
-<h2>Impact</h2>
-<p>This project aims to support international students and beginners in Germany, easing the challenge of speaking practice, boosting confidence, and demonstrating the power of AI-assisted learning. It's a tool with immediate utility and a vision for scalable, adaptive language education.</p>
-
-<footer>
-  &copy; 2025 Gokul Kanna — All rights reserved.
-</footer>
-
+    <footer>Gokul Kanna · German A1 Speaking Buddy</footer>
+  </main>
 </body>
 </html>
-
-
-
-
